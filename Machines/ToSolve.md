@@ -1,0 +1,21 @@
+| Rank | Machine      | Official difficulty* | Key focus                                   | Why this difficulty?                                                                                            |
+| ---: | ------------ | -------------------- | ------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+|    1 | Bashed       | Easy                 | Web shell, directory discovery              | Straightforward web enumeration and shell discovery.                                                            |
+|    2 | Cronos       | Medium               | DNS, zone transfer, SQLi, command injection | Requires connecting DNS enumeration with web exploitation and cron-based privilege escalation.                  |
+|    3 | TwoMillion   | Easy                 | API exploitation, command injection         | Introduces API authorization flaws, command injection, credential reuse, and kernel exploitation.               |
+|    4 | Cap          | Easy                 | PCAP analysis, IDOR                         | Combines web enumeration, insecure access controls, and packet analysis.                                        |
+|    5 | Alert        | Easy                 | Web enumeration, XSS                        | Requires investigating web content and chaining vulnerabilities.                                                |
+|    6 | Headless     | Easy                 | XSS, command injection                      | Requires understanding how XSS can be used in an application workflow to obtain access.                         |
+|    7 | BountyHunter | Easy                 | XXE, Python exploitation                    | Requires understanding XML parsing and following the application logic.                                         |
+|    8 | Friendzone   | Easy                 | DNS, LFI                                    | Involves DNS enumeration, web vulnerabilities, and Linux privilege escalation.                                  |
+|    9 | GoodGames    | Easy                 | SQLi, SSTI                                  | Requires recognizing and exploiting server-side template injection.                                             |
+|   10 | Editorial    | Easy                 | SSRF, API enumeration                       | Requires identifying SSRF and exploring internal services or application functionality.                         |
+|   11 | Usage        | Easy                 | SQLi, file upload                           | Requires chaining web vulnerabilities with Linux privilege escalation.                                          |
+|   12 | OpenSource   | Easy                 | Source code review, Git                     | Requires investigating application code, Git artifacts, and the available attack surface.                       |
+|   13 | Forge        | Easy                 | SSRF                                        | Requires careful handling of internal requests, filtering, and service interactions.                            |
+|   14 | Shibboleth   | Medium               | IPMI, Zabbix exploitation                   | Requires service-specific enumeration and understanding monitoring infrastructure.                              |
+|   15 | Nineveh      | Medium               | Brute force, LFI                            | Requires multiple enumeration steps and chaining web vulnerabilities.                                           |
+|   16 | Enterprise   | Hard                 | WordPress, SQLi                             | Requires more complex enumeration and exploitation across application components.                               |
+|   17 | RedCross     | Hard                 | XSS, SQLi                                   | Involves chaining vulnerabilities and navigating a more involved application attack path.                       |
+|   18 | Timing       | Medium               | LFI, mass assignment                        | Requires understanding application behavior and identifying how separate weaknesses interact.                   |
+|   19 | Node         | Medium               | API exploitation, deserialization           | Requires understanding JavaScript-based application behavior and exploiting weaknesses across the attack chain. |
