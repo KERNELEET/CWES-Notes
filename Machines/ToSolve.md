@@ -19,3 +19,4 @@
 |   17 | RedCross     | Hard                 | XSS, SQLi                                   | Involves chaining vulnerabilities and navigating a more involved application attack path.                       |
 |   18 | Timing       | Medium               | LFI, mass assignment                        | Requires understanding application behavior and identifying how separate weaknesses interact.                   |
 |   19 | Node         | Medium               | API exploitation, deserialization           | Requires understanding JavaScript-based application behavior and exploiting weaknesses across the attack chain. |
+https://app.hackthebox.com/tracks/87
