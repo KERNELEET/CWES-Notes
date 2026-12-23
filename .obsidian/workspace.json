@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Machines/ToSolve.md",
+                "file": "Machines/GoodGamesGuide.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ToSolve"
+              "title": "GoodGamesGuide"
             }
           }
         ]
@@ -190,7 +190,17 @@
   },
   "active": "3291a05aeee5963a",
   "lastOpenFiles": [
+    "For Exam/Resources.md",
+    "Machines/GoodGamesGuide.md",
+    "For Exam/Wordlists.md",
+    "For Exam",
+    "Pasted image 20261220032902.png",
+    "Machines/ToSolve.md",
+    "Machines/Bashed.md",
+    "Machines/Cronos.md",
     "Machines/TwoMillion.md",
+    "Extra.md",
+    "Web Requests/Revision.md",
     "API Attacks/Skill Assessement.md",
     "File Upload Attacks/Skill Assessment.md",
     "File Upload Attacks/Revision.md",
@@ -209,7 +219,6 @@
     "Pasted image 20261214195633.png",
     "Broken Authentication/Skill Assessement.md",
     "Web Attacks",
-    "Pasted image 20261214081640.png",
     "Broken Authentication/Revision.md",
     "Broken Authentication",
     "Common Applications/Drupal - Discovery & Enumeration.md",
@@ -222,18 +231,10 @@
     "Login Brute Forcing/Revision.md",
     "Server Side Attacks/Skill Assessment.md",
     "Login Brute Forcing",
-    "Extra.md",
-    "Machines/ToSolve.md",
-    "Machines/Cronos.md",
-    "Machines/Bashed.md",
-    "File Inclusion/Skill Assesstment.md",
-    "Command Injections/Revision.md",
     "Server Side Attacks",
-    "Command Injections/Skill Assessement.md",
     "File Upload Attacks",
     "Command Injections",
     "SQLMap",
-    "SQLi Fundamentals",
-    "Cross Site Scripting XXS"
+    "SQLi Fundamentals"
   ]
 }
